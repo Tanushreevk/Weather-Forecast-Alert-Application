@@ -1,0 +1,1 @@
+print("Weather Forecast & Alert Application")
